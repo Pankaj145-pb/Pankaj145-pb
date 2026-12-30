@@ -121,26 +121,6 @@ developer = {
 - 📱 Responsive PWAs with service workers and offline capability
 - 🧪 Unit & E2E testing with Jasmine, Jest, and Cypress
 
-**TypeScript Patterns I Live By:**
-```typescript
-// Strongly typed AI response streaming
-interface StreamChunk<T = string> {
-  delta:     T;
-  finished:  boolean;
-  metadata?: Record<string, unknown>;
-}
-
-// Generic RAG query service
-class RAGQueryService<TDoc extends BaseDocument> {
-  async query(input: QueryInput): Promise<Observable<StreamChunk>> {
-    return this.http.post<StreamChunk>('/api/rag/stream', input).pipe(
-      retryWhen(errors => errors.pipe(delay(1000), take(3))),
-      catchError(this.handleError.bind(this))
-    );
-  }
-}
-```
-
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=flat-square&logo=reactivex&logoColor=white)
@@ -195,21 +175,6 @@ class RAGQueryService<TDoc extends BaseDocument> {
 - Thread management, conversation history, and context window controls
 - Role-based access control with workspace isolation
 
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Pankaj145-pbE&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Pankaj145-pb&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Pankaj145-pb&theme=tokyonight&hide_border=true)
-
-</div>
-
----
 
 ## 📫 Connect
 
